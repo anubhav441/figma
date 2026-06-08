@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Perfect Compliance</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Inter:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HERO SECTION (UNCHANGED) -->
+    <section class="hero-section">
+        <nav class="navbar">
+            <div class="container nav-inner">
+
+                <img src="Assets - Images & Icons/Logo.png"
+                    class="nav-logo"
+                    alt="Logo">
+
+                    <ul class="nav-links">
+                        <li><a href="#" class="active body-medium">Home</a></li>
+                        <li><a href="#" class="body-medium">About us</a></li>
+                        <li><a href="#" class="body-medium">Our Services</a></li>
+                        <li><a href="#" class="body-medium">Pricing</a></li>
+                        <li><a href="#" class="body-medium">FAQ</a></li>
+                        <li><a href="#" class="body-medium">Contact</a></li>
+                    </ul>
+
+                    <button class="btn-contact body-medium">
+                         <img src="Assets - Images & Icons/Contact-icon.png" width="20">
+                              Contact Us
+                     </button>
+
+        <!-- Mobile / Tablet Menu Button -->
+                        <button class="menu-btn" id="menuBtn">
+                            ☰
+                        </button>
+
+            </div>
+        </nav>
+
+        <div class="container hero-container">
+            <div class="hero-text">
+                <div class="title-wrap">
+                    <h1 class="h1-heading">Simplifying <span class="blue-text">Compliance</span> For Research Analysts</h1>
+                    <img src="Assets - Images & Icons/underline-Vector.png" class="brush-underline" alt="">
+                </div>
+                <p class="body-regular hero-desc">Stay focused on your insights—we’ll handle the compliance. Our expert solutions ensure your research practices meet every regulatory requirement with confidence and ease.</p>
+                
+                <div class="feature-list">
+                    <div class="feat-item body-medium"><img src="Assets - Images & Icons/check-sign.png"> End-To-End Compliance Support</div>
+                    <div class="feat-item body-medium"><img src="Assets - Images & Icons/check-sign.png"> Regulatory Filings Made Simple</div>
+                    <div class="feat-item body-medium"><img src="Assets - Images & Icons/check-sign.png"> Tailored Solutions For Independent Analysts & Firms</div>
+                </div>
+
+                <div class="hero-actions">
+                    <button class="btn-solid body-medium">Get Started</button>
+                    <button class="btn-outline body-medium">Book A Consultation</button>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <img src="Assets - Images & Icons/Banner Image.png" class="banner-img" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: FIXED CHEVRONS & ARROW -->
+    <section class="details-section">
+        <div class="container relative-box">
+            
+            <!-- ARROW: Positioned relative to container width -->
+            <img src="Assets - Images & Icons/Vector2.png" class="arrow-visual" alt="">
+
+            <div class="details-header-row">
+                <div class="header-col-left">
+                    <h2 class="h2-heading">Why <span class="blue-text">Compliance Matters</span> For Research Analysts</h2>
+                </div>
+                <div class="header-col-right">
+                    <p class="body-regular">In Today’s Regulatory Environment, Even A Small Oversight Can Lead To Penalties, Reputational Risks, And Loss Of Client Trust. We Help Research Analysts And Firms Navigate Complex Compliance Requirements So They Can Focus On Delivering High-Quality Research Without Worry.</p>
+                </div>
+            </div>
+
+            <div class="details-main-grid">
+                <div class="illustration-box">
+                    <img src="Assets - Images & Icons/Section2-Image.png" class="sec2-main-img" alt="Illustration">
+                </div>
+
+                <div class="cards-stack">
+                    <img src="Assets - Images & Icons/Vector1.png" class="chevrons-visual" alt="">
+                    <div class="info-card-box">
+                        <div class="icon-circle">
+                            <img src="Assets - Images & Icons/Regulatory Clarity.png" alt="icon">
+                        </div>
+                        <div class="info-card-text">
+                            <h3 class="large-title">Regulatory Clarity</h3>
+                            <p class="body-regular">We Decode Complex Compliance Rules Into Simple, Actionable Steps.</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card-box">
+                        <div class="icon-circle">
+                            <img src="Assets - Images & Icons/Hassle-Free Filings Clarity.png" alt="icon">
+                        </div>
+                        <div class="info-card-text">
+                            <h3 class="large-title">Hassle-Free Filings Clarity</h3>
+                            <p class="body-regular">From Registration To Ongoing Reporting—We Manage It End-To-End.</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card-box">
+                        <div class="icon-circle">
+                            <img src="Assets - Images & Icons/Risk Protection.png" alt="icon">
+                        </div>
+                        <div class="info-card-text">
+                            <h3 class="large-title">Risk Protection</h3>
+                            <p class="body-regular">Stay Ahead Of Audits, Inspections, And Compliance Gaps With Proactive Support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CHEVRONS: Now inside the container to match text alignment -->
+            
+        </div>
+    </section>
+
+    <!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<!-- Sidebar -->
+<div class="sidebar" id="sidebar">
+
+    <div class="sidebar-header">
+        <img src="Assets - Images & Icons/Logo.png"
+             class="sidebar-logo"
+             alt="Logo">
+
+        <button class="close-btn" id="closeBtn">
+            ✕
+        </button>
+    </div>
+
+    <ul class="sidebar-links">
+
+        <li><a href="#">🏠 Home</a></li>
+        <li><a href="#">ℹ️ About Us</a></li>
+        <li><a href="#">🛠 Our Services</a></li>
+        <li><a href="#">🏷 Pricing</a></li>
+        <li><a href="#">❓ FAQ</a></li>
+        <li><a href="#">📱 Contact</a></li>
+
+    </ul>
+
+    <button class="sidebar-contact-btn">
+        Contact Us
+    </button>
+
+</div>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const closeBtn = document.getElementById("closeBtn");
+const sidebar = document.getElementById("sidebar");
+const overlay = document.getElementById("sidebarOverlay");
+
+menuBtn.addEventListener("click", () => {
+    sidebar.classList.add("active");
+    overlay.classList.add("active");
+});
+
+closeBtn.addEventListener("click", () => {
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+});
+
+overlay.addEventListener("click", () => {
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+});
+</script>
+
+</body>
+</html>
